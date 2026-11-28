@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.voyage.networth",
+    "sha256_cert_fingerprints": ["D2:CC:A5:C3:3D:CD:19:0E:42:3B:3C:E2:5F:E7:7A:67:54:16:8C:74:35:C7:2E:34:9D:3C:CC:5B:CD:EB:C6:2B"]
+  }
+}]
